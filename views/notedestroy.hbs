@@ -1,0 +1,10 @@
+<form action="/notes/destroy/confirm" method="POST" >
+    <div class="container-fluid">
+        <input type="hidden" name="notekey" value="{{#if note}}{{notekey}}{{/if}}">
+        <p class="form-text">Delete {{ note.title }}?</p><br>
+        <div class="btn-group">
+            <button type="submit" value="Delete" class="btn btn-outline-danger">Delete</button>
+            <a class="btn btn-outline-primary" href="/notes/view?key={{#if note}}{{notekey}}{{/if}}" role="button">Cancel</a>
+        </div>
+    </div>
+</form>
